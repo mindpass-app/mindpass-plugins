@@ -1,0 +1,33 @@
+{
+  "name": "mindpass",
+  "version": "0.1.0",
+  "description": "Adds your saved MindPass context to every prompt, and suggests what is worth saving for your review.",
+  "author": {
+    "name": "MindPass",
+    "url": "https://mindpass.app"
+  },
+  "homepage": "https://mindpass.app/developers",
+  "license": "Apache-2.0",
+  "keywords": [
+    "memory",
+    "context",
+    "mindpass"
+  ],
+  "hooks": "./hooks/hooks.json",
+  "interface": {
+    "displayName": "MindPass",
+    "shortDescription": "Your Spaces in every prompt",
+    "longDescription": "Before each prompt, adds your saved MindPass context as clearly marked reference data (within 800 ms, or not at all). When a turn ends, sends what you asked to be remembered to MindPass as suggestions for your review. Type \"mindpass connect\" to start.",
+    "developerName": "MindPass",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://mindpass.app/developers",
+    "privacyPolicyURL": "https://mindpass.app/privacy",
+    "termsOfServiceURL": "https://mindpass.app/terms",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  }
+}

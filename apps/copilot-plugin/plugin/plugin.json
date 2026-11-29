@@ -1,0 +1,13 @@
+{
+  "name": "mindpass",
+  "version": "0.1.0",
+  "description": "Adds your saved MindPass context to Copilot sessions and prompts, and suggests what is worth saving for your review.",
+  "author": {
+    "name": "MindPass",
+    "url": "https://mindpass.app"
+  },
+  "homepage": "https://mindpass.app/developers",
+  "license": "Apache-2.0",
+  "keywords": ["memory", "context", "mindpass"],
+  "category": "productivity"
+}

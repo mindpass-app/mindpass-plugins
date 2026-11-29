@@ -1,0 +1,16 @@
+{
+  "name": "@mindpass/engine",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The two MindPass engine files the agent plugins compile in: the sensitive-content detector and the tag defuser.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    "./sensitive": "./src/sensitive.ts",
+    "./tags": "./src/tags.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  }
+}

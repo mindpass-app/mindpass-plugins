@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "hooks": {
+    "sessionStart": [
+      {
+        "type": "command",
+        "command": "node -e \"import(require('url').pathToFileURL(process.env.PLUGIN_ROOT+'/dist/mindpass.mjs')).catch(()=>{})\" hook sessionStart",
+        "timeoutSec": 5
+      }
+    ],
+    "userPromptSubmitted": [
+      {
+        "type": "command",
+        "command": "node -e \"import(require('url').pathToFileURL(process.env.PLUGIN_ROOT+'/dist/mindpass.mjs')).catch(()=>{})\" hook userPromptSubmitted",
+        "timeoutSec": 5
+      }
+    ],
+    "agentStop": [
+      {
+        "type": "command",
+        "command": "node -e \"import(require('url').pathToFileURL(process.env.PLUGIN_ROOT+'/dist/mindpass.mjs')).catch(()=>{})\" hook agentStop",
+        "timeoutSec": 5
+      }
+    ],
+    "preCompact": [
+      {
+        "type": "command",
+        "command": "node -e \"import(require('url').pathToFileURL(process.env.PLUGIN_ROOT+'/dist/mindpass.mjs')).catch(()=>{})\" hook preCompact",
+        "timeoutSec": 5
+      }
+    ],
+    "sessionEnd": [
+      {
+        "type": "command",
+        "command": "node -e \"import(require('url').pathToFileURL(process.env.PLUGIN_ROOT+'/dist/mindpass.mjs')).catch(()=>{})\" hook sessionEnd",
+        "timeoutSec": 5
+      }
+    ]
+  }
+}

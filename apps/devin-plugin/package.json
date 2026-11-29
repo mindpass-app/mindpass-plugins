@@ -1,0 +1,20 @@
+{
+  "name": "@mindpass/devin-plugin",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MindPass for Devin (the Devin CLI and Devin Desktop): a plugin whose hooks add the user's saved context to every prompt and suggest what is worth saving.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "node build.mjs && vitest run --passWithNoTests",
+    "package": "node scripts/package.mjs"
+  },
+  "dependencies": {
+    "@mindpass/agent-core": "workspace:*"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

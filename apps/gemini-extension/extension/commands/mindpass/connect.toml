@@ -1,0 +1,10 @@
+# /mindpass:connect. The extension's BeforeAgent hook answers it and drops the prompt, so it never reaches the model.
+# The text after the marker line is only read by a model when the hooks did not run.
+description = "Connect this computer to your MindPass account in your browser (/mindpass:connect code for a code)"
+prompt = """/mindpass:connect {{args}}
+
+--- MindPass: you are reading this because the extension hooks did not run ---
+The MindPass extension answers /mindpass: commands in its BeforeAgent hook, before a prompt reaches the model. That hook did not run: hooks are switched off in Gemini CLI's settings, the extension is disabled, or it was not built. Do not run any command and do not call any tool. Reply to the user with exactly this text and nothing else:
+
+MindPass: no answer to /mindpass:connect because the extension's hooks did not run. Check that hooks are on (hooksConfig.enabled in ~/.gemini/settings.json) and that the extension is enabled (gemini extensions list), then restart Gemini CLI. You can also run it in a terminal of your own: node ~/.gemini/extensions/mindpass/dist/mindpass.mjs connect (it opens your browser; add --code for a code)
+"""

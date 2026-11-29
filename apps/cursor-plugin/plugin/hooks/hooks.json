@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "hooks": {
+    "sessionStart": [
+      {
+        "command": "node -e \"import(require('url').pathToFileURL(process.env.CURSOR_PLUGIN_ROOT+'/dist/mindpass.mjs')).catch(()=>{})\" hook",
+        "timeout": 5
+      }
+    ],
+    "beforeSubmitPrompt": [
+      {
+        "command": "node -e \"import(require('url').pathToFileURL(process.env.CURSOR_PLUGIN_ROOT+'/dist/mindpass.mjs')).catch(()=>{})\" hook",
+        "timeout": 5
+      }
+    ],
+    "stop": [
+      {
+        "command": "node -e \"import(require('url').pathToFileURL(process.env.CURSOR_PLUGIN_ROOT+'/dist/mindpass.mjs')).catch(()=>{})\" hook",
+        "timeout": 5
+      }
+    ],
+    "sessionEnd": [
+      {
+        "command": "node -e \"import(require('url').pathToFileURL(process.env.CURSOR_PLUGIN_ROOT+'/dist/mindpass.mjs')).catch(()=>{})\" hook",
+        "timeout": 5
+      }
+    ]
+  }
+}

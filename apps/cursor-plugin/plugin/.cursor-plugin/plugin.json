@@ -1,0 +1,20 @@
+{
+  "name": "mindpass",
+  "version": "0.1.0",
+  "description": "Adds your saved MindPass context when a chat starts, gives the agent the MindPass tools for the rest, and suggests what is worth saving for your review.",
+  "author": {
+    "name": "MindPass"
+  },
+  "homepage": "https://mindpass.app/developers",
+  "license": "Apache-2.0",
+  "keywords": [
+    "memory",
+    "context",
+    "mindpass"
+  ],
+  "logo": "assets/logo.png",
+  "rules": "rules",
+  "commands": "commands",
+  "hooks": "hooks/hooks.json",
+  "mcpServers": "mcp.json"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "@mindpass/claude-code-plugin",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MindPass for Claude Code: a plugin whose hooks add the user's saved context to every prompt and suggest what is worth saving.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "node build.mjs && vitest run --passWithNoTests",
+    "measure": "node build.mjs && node scripts/measure.mjs"
+  },
+  "dependencies": {
+    "@mindpass/agent-core": "workspace:*"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "@mindpass/cursor-plugin",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MindPass for Cursor: a plugin whose hooks add the user's saved context when a chat starts, answer the mindpass commands and suggest what is worth saving.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "node build.mjs && vitest run --passWithNoTests",
+    "package": "node scripts/package.mjs"
+  },
+  "dependencies": {
+    "@mindpass/agent-core": "workspace:*"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

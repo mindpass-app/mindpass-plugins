@@ -1,0 +1,21 @@
+{
+  "name": "@mindpass/gemini-extension",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MindPass for Gemini CLI: an extension whose hooks add the user's saved context to every prompt and suggest what is worth saving.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "node build.mjs && vitest run --passWithNoTests",
+    "package": "node scripts/package.mjs"
+  },
+  "dependencies": {
+    "@mindpass/agent-core": "workspace:*"
+  },
+  "devDependencies": {
+    "dotenv": "17.2.4",
+    "esbuild": "0.28.2"
+  }
+}

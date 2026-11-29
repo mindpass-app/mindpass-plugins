@@ -1,0 +1,25 @@
+{
+  "mindpass": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "node ./dist/mindpass.mjs hook SessionStart",
+        "timeout": 10
+      }
+    ],
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "node ./dist/mindpass.mjs hook PreInvocation",
+        "timeout": 10
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "node ./dist/mindpass.mjs hook Stop",
+        "timeout": 10
+      }
+    ]
+  }
+}

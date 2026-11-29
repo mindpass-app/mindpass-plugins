@@ -1,0 +1,16 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "mindpass",
+  "displayName": "MindPass",
+  "version": "0.1.0",
+  "description": "Adds your saved MindPass context to each prompt, and suggests what you asked to be remembered for your review in MindPass.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": ["mindpass status", "mindpass connect"],
+  "author": {
+    "name": "MindPass",
+    "url": "https://mindpass.app"
+  },
+  "homepage": "https://mindpass.app/developers",
+  "license": "Apache-2.0",
+  "keywords": ["memory", "context", "mindpass"]
+}

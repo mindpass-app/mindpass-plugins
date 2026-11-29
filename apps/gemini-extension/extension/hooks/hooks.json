@@ -1,0 +1,57 @@
+{
+  "description": "MindPass: a connection line at session start, your Spaces before each prompt, save suggestions when a turn ends.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "name": "mindpass",
+            "type": "command",
+            "command": "node --no-warnings \"${extensionPath}${/}dist${/}mindpass.mjs\" hook; exit 0",
+            "description": "Says whether MindPass is connected.",
+            "timeout": 5000
+          }
+        ]
+      }
+    ],
+    "BeforeAgent": [
+      {
+        "hooks": [
+          {
+            "name": "mindpass",
+            "type": "command",
+            "command": "node --no-warnings \"${extensionPath}${/}dist${/}mindpass.mjs\" hook; exit 0",
+            "description": "Adds your saved MindPass context to the prompt, and answers /mindpass: commands.",
+            "timeout": 5000
+          }
+        ]
+      }
+    ],
+    "AfterAgent": [
+      {
+        "hooks": [
+          {
+            "name": "mindpass",
+            "type": "command",
+            "command": "node --no-warnings \"${extensionPath}${/}dist${/}mindpass.mjs\" hook; exit 0",
+            "description": "Sends what you asked to be remembered to MindPass as suggestions for your review.",
+            "timeout": 5000
+          }
+        ]
+      }
+    ],
+    "PreCompress": [
+      {
+        "hooks": [
+          {
+            "name": "mindpass",
+            "type": "command",
+            "command": "node --no-warnings \"${extensionPath}${/}dist${/}mindpass.mjs\" hook; exit 0",
+            "description": "Lets your Spaces be added again after the conversation is compressed.",
+            "timeout": 5000
+          }
+        ]
+      }
+    ]
+  }
+}

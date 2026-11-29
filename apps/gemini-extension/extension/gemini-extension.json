@@ -1,0 +1,5 @@
+{
+  "name": "mindpass",
+  "version": "0.1.0",
+  "description": "Adds your saved MindPass context to every prompt, and suggests what is worth saving for your review."
+}

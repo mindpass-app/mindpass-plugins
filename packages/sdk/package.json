@@ -1,0 +1,30 @@
+{
+  "name": "@mindpass/sdk",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Connect with MindPass: OAuth (PKCE or device code) and the MindPass MCP calls for third-party apps.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": ["dist"],
+  "publishConfig": { "access": "public" },
+  "sideEffects": false,
+  "engines": { "node": ">=20" },
+  "homepage": "https://mindpass.app/developers",
+  "keywords": ["mindpass", "mcp", "oauth", "context", "memory"],
+  "scripts": {
+    "build": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\" && tsc -p tsconfig.build.json",
+    "prepack": "pnpm run build",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run --passWithNoTests"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
