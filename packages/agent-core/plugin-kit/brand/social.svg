@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640">
+  <!-- The repository's social preview (GitHub: Settings, Social preview). -->
+  <rect width="1280" height="640" fill="#0d100d"/>
+  <g transform="translate(96 150)" font-family="IBM Plex Sans">
+    <text x="0" y="0" fill="#e2cf98" font-size="22" font-weight="600" letter-spacing="4">MINDPASS · AI PASSPORT</text>
+    <text fill="#f4f0e7" font-size="70" font-weight="600" letter-spacing="-1.5"><tspan x="0" y="92">Never explain</tspan><tspan x="0" y="174">yourself to AI again.</tspan></text>
+    <text fill="#b9b8ad" font-size="27"><tspan x="0" y="248">One memory for all your AI apps, and plugins that</tspan><tspan x="0" y="288">bring it into every coding agent.</tspan></text>
+    <text x="0" y="364" fill="#8d8f86" font-size="21">Claude Code · Codex · Cursor · Devin · Antigravity · GitHub Copilot · Gemini CLI</text>
+  </g>
+  <g transform="translate(882 150) scale(0.6)">
+  <defs>
+    <radialGradient id="cover" cx="30%" cy="22%" r="95%">
+      <stop offset="0" stop-color="#3f8a57"/>
+      <stop offset="0.55" stop-color="#1d5a36"/>
+      <stop offset="1" stop-color="#0e3a22"/>
+    </radialGradient>
+    <linearGradient id="foil" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6e7b8"/>
+      <stop offset="0.45" stop-color="#e2cf98"/>
+      <stop offset="0.7" stop-color="#c7a660"/>
+      <stop offset="1" stop-color="#ead8a2"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.10"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="114" fill="url(#cover)"/>
+  <rect width="512" height="512" rx="114" fill="url(#sheen)"/>
+  <rect x="34" y="34" width="444" height="444" rx="84" fill="none" stroke="url(#foil)" stroke-width="3" opacity="0.75"/>
+  <g transform="translate(118 118) scale(11.5)" fill="none" stroke-linecap="round">
+    <g transform="translate(0 0.28)" stroke="#06261a" opacity="0.55">
+      <rect x="2.5" y="6.5" width="8" height="14" rx="2" stroke-width="2"/>
+      <rect x="13.5" y="3.5" width="8" height="14" rx="2" stroke-width="2"/>
+      <path d="M6.5 11.5C8.2 6.6 14.6 5 17.5 8.3" stroke-width="2.2"/>
+      <circle cx="17.5" cy="8.4" r="1.9" fill="#06261a" stroke="none"/>
+    </g>
+    <rect x="2.5" y="6.5" width="8" height="14" rx="2" stroke="url(#foil)" stroke-width="2" fill="#0e3a22" fill-opacity="0.35"/>
+    <rect x="13.5" y="3.5" width="8" height="14" rx="2" stroke="url(#foil)" stroke-width="2" fill="#0e3a22" fill-opacity="0.35"/>
+    <path d="M6.5 11.5C8.2 6.6 14.6 5 17.5 8.3" stroke="url(#foil)" stroke-width="2.2"/>
+    <circle cx="17.5" cy="8.4" r="1.9" fill="url(#foil)" stroke="none"/>
+  </g>
+  </g>
+  <text x="96" y="604" fill="#3d443c" font-family="IBM Plex Mono" font-size="17" letter-spacing="1">P&lt;MINDPASS&lt;&lt;YOU&lt;&lt;PLUGINS&lt;&lt;EVERY&lt;AI&lt;AGENT&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;</text>
+</svg>
