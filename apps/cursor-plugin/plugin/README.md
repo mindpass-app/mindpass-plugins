@@ -25,6 +25,6 @@ Needs Node.js 20.3 or later on your `PATH`.
 
 Sent to MindPass (`api.mindpass.app`, `mcp.mindpass.app`, or the MindPass desktop app on `127.0.0.1`) by the hooks: the workspace folder's name (never its path) as the search query when a chat starts, and the sentences proposed as suggestions. Not your prompts, your e-mail address, files, paths, answers or tool output. Tokens are kept in the OS keychain (or a 0600 file where there is none). The sentences picked for a suggestion are held in a 0600 file until they are sent, and deleted then, when the chat ends, or after a day.
 
-The full documentation, including the desktop app, the settings and how to remove the plugin, is in the package's README (`apps/cursor-plugin/README.md` in https://github.com/thealanby/mindpass-plugins).
+The full documentation, including the desktop app, the settings and how to remove the plugin, is in the package's README (`apps/cursor-plugin/README.md` in https://github.com/mindpass-app/mindpass-plugins).
 
 Licence: Apache-2.0 (the `LICENSE` file in this folder). It covers the plugin's code. It does not cover the MindPass name or logo, or the MindPass service the plugin connects to.

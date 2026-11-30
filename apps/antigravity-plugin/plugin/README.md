@@ -23,6 +23,6 @@ Needs Node.js 20.3 or later on your `PATH`.
 
 Sent to MindPass (`api.mindpass.app`, `mcp.mindpass.app`, or the MindPass desktop app on `127.0.0.1`) by the hooks: the first 500 characters of what you typed, as the search query, and the sentences proposed as suggestions. Not the conversation id, paths, files, the model's answers or tool output. Tokens are kept in the OS keychain (or a 0600 file where there is none).
 
-The full documentation, including the desktop app, the settings and how to remove the plugin, is in the package's README (`apps/antigravity-plugin/README.md` in https://github.com/thealanby/mindpass-plugins).
+The full documentation, including the desktop app, the settings and how to remove the plugin, is in the package's README (`apps/antigravity-plugin/README.md` in https://github.com/mindpass-app/mindpass-plugins).
 
 Licence: Apache-2.0 (the `LICENSE` file in this folder). It covers the plugin's code. It does not cover the MindPass name or logo, or the MindPass service the plugin connects to.
